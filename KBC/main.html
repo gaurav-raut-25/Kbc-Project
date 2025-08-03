@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOS</title>
+    <link rel="stylesheet" href="css/tos.css">
+    <link rel="stylesheet" href="css/play.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="js/jQuery.js"></script>
+    <script src="js/main.js"></script>
+</head>
+<body>
+    <audio src="audio/intro.mp3" id="intro"></audio>
+    <audio src="audio/clock_ticking.mp3" id="clock_ticking"></audio>
+    <audio src="audio/right_answer.mp3" id="ans_right"></audio>
+    <audio src="audio/wrong_answer.mp3" id="ans_wrong"></audio>
+    <audio src="audio/next_question.mp3" id="next_question"></audio>
+    <audio src="audio/ambient.mp3" id="ambient"></audio>
+    <audio src="audio/timeout.mp3" id="timeout"></audio>
+    <div class="ctn_outline ctn_fill" id="ctn_expert_adv">
+        Expert says Option : #<span id="expert_adv">0</span>
+    </div>
+    <div id="main_ctn">
+        <div id="ctn_tos">
+            <div id="fade_gradient">
+                <div id="left_grad"></div>
+                <div id="top_grad"></div>
+            </div>
+            <ol class="ctn_block ctn_outline" id="tos">
+                <li>Eligibility</li>
+                <ul>
+                    <li>Open to legal residents of India, aged 13 years or older.</li>
+                    <li>Employees, agents, and affiliates of Sony Entertainment Television are not eligible.</li>
+                    <li>Contestants must meet all eligibility criteria, including background checks and availability for filming.</li>
+                </ul>
+                <li>Participation Process</li>
+                <ul>
+                    <li>Register via official Sony Entertainment Television platforms or other entry methods (SMS, phone calls, online quizzes).</li>
+                    <li>All information must be accurate and complete.</li>
+                    <li>Contestants are selected based on screening, interviews, or other selection methods.</li>
+                </ul>
+                <li>Prizes</li>
+                <ul>
+                    <li>Winners may receive cash prizes or other prizes up to 5 Crores.</li>
+                    <li>Prizes are non-transferable, non-refundable, and subject to applicable taxes.</li>
+                    <li>The Show reserves the right to modify, substitute, or withdraw prizes.</li>
+                </ul>
+                <li>Confidentiality and Publicity</li>
+                <ul>
+                    <li>Contestants consent to the use of their name, image, voice, and biographical information for promotional purposes.</li>
+                    <li>Participation in media events or interviews may be required.</li>
+                </ul>
+                <li>Conduct and Behavior</li>
+                <ul>
+                    <li>Contestants must act professionally and respectfully, disruptive behavior may result in disqualification.</li>
+                    <li>Disqualification may occur for unethical behavior or rule violations.</li>
+                </ul>
+                <li>Liability and Disclaimers</li>
+                <ul>
+                    <li>Sony Entertainment Television is not liable for any damages arising from participation or prize use.</li>
+                    <li>Prize availability and terms are subject to change.</li>
+                    <li>Participation is at the contestant's own risk.</li>
+                </ul>
+                <form id="form_tos">
+                <div id="ctn_tos_consent">
+                    <input type="checkbox" id="tos_consent">&nbsp&nbsp&nbsp&nbsp I Agree with the aforementioned Terms&Conditions
+                </div>
+                </form>
+            </ol>
+            <a href="play.html" id="start_btn" class="ctn_block ctn_outline blockt ctn_fill">Start</a>
+            <a href="index.html" id="quit_btn" class="ctn_block ctn_outline blockt ctn_fill">Quit</a>
+        </div>
+        <img src="img/kbc_logo.png" id="spinning_img">
+        <div id="ctn_img">
+            <img src="img/tos.png">
+        </div>
+        <div class="ctn_outline" id="ctn_quit">Quit</div>
+        <div class="ctn_outline" id="ctn_next">Start</div>
+        <div class="ctn_outline" id="ctn_timer"><span id="timer">00</span></div>
+        <div id="screen">
+            <div id="ctn_lifelines">
+                <div class="lifelines ctn_outline" id="ctn_lifeline_1"><img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%2Fid%2FOIP.tb62CQwO7d5ps1I-mPtwLQHaHZ%3Fpid%3DApi&f=1&ipt=a13aca1626be18f9eb181a106c875b9de942c895abc29910819fc2c323e27e75&ipo=images" id="lifeline_1"></div>
+                <div class="lifelines ctn_outline" id="ctn_lifeline_2"><img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fthvnext.bing.com%2Fth%2Fid%2FOIP.edkNyM5jGj6ZwDbtA3MtkAHaHt%3Fcb%3Dthvnext%26pid%3DApi&f=1&ipt=f4ade0f67e7a22b67fe25f3a96ff808ddef04efe56a00ca22bc2f6fa7748e771&ipo=images" id="lifeline_2"></div>
+                <div class="lifelines ctn_outline" id="ctn_lifeline_3"><img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.l5sWO-VL4FA3D8O22GRdfwHaFS%3Fpid%3DApi&f=1&ipt=36ada03288532dfcf949c5976bbffbedb0b516bfbd0247110d2bfa1c8128a360&ipo=images" id="lifeline_3"></div>
+                <div class="lifelines ctn_outline" id="ctn_lifeline_4"><img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.JQSmNUGmNLqQ6-LQCumXmAHaHa%3Fr%3D0%26pid%3DApi&f=1&ipt=229f6d5190cfccfd3d51009bd430bbfb227a4f492e5a99fb955755c6343a3e5c&ipo=images" id="lifeline_4"></div>
+            </div>
+            <div class="ctn_outline" id="ctn_audience_poll">
+                <div class="poll" id="poll_1"><div class="ctn_outline poll_fill" id="poll_fill_1"></div><div class="ctn_outline poll_placeholder">#1</div></div>
+                <div class="poll" id="poll_2"><div class="ctn_outline poll_fill" id="poll_fill_2"></div><div class="ctn_outline poll_placeholder">#2</div></div>
+                <div class="poll" id="poll_3"><div class="ctn_outline poll_fill" id="poll_fill_3"></div><div class="ctn_outline poll_placeholder">#3</div></div>
+                <div class="poll" id="poll_4"><div class="ctn_outline poll_fill" id="poll_fill_4"></div><div class="ctn_outline poll_placeholder">#4</div></div>
+            </div>
+            <span class="ctn_outline" id="status">
+                Question :<span id="q_no">0</span><br>
+                Prize Secured :<span id="prize_amt">0</span>
+            </span>
+            <div id="host"><img src="img/play.png"></div>
+            <div class="ctn_outline" id="ctn_dspl">
+                <div class="ctn_outline" id="ctn_question"><span id="question">Your Questions will Appear Here, Click on the Following Options to Answer:-</span></div>
+                <div id="options">
+                    <div class="options ctn_outline" id="ctn_opt1"><span id="opt1">Option #1</span></div>
+                    <div class="options ctn_outline" id="ctn_opt2"><span id="opt2">Option #2</span></div>
+                    <div class="options ctn_outline" id="ctn_opt3"><span id="opt3">Option #3</span></div>
+                    <div class="options ctn_outline" id="ctn_opt4"><span id="opt4">Option #4</span></div>
+                    <div class="options ctn_outline" id="ctn_opt_correct" hidden><span id="opt_correct">correct</span></div>
+                </div>
+            </div>
+        </div>
+        <div id="ctn_prize_pool">
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_15">5,00,00,000</div>
+            <hr>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_14">2,50,00,000</div>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_13">1,00,00,000</div>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_12">60,00,000</div>
+            <hr>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_11">35,00,000</div>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_10">12,00,000</div>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_9">4,00,000</div>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_8">1,20,000</div>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_7">70,000</div>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_6">45,000</div>
+            <hr>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_5">25,000</div>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_4">15,000</div>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_3">9,000</div>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_2">3,000</div>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_1">1,000</div>
+            <div class="prize_pool ctn_outline blockt ctn_fill" id="prize_id_0" hidden>0</div>
+        </div>
+    </div>
+</body>
+</html>

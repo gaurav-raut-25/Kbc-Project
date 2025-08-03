@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KBC</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="/resources/demos/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="js/jQuery.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+    <script src="js/index.js"></script>
+</head>
+<body>
+    <div id="main_ctn">
+        <div id="time_ctn">
+            <div class="ctn_block ctn_outline blockt ctn_fill" id="ctn_clock"><span id="clock"></span></div>
+            <div class="ctn_block ctn_outline" id="ctn_time_img"><img src="" id="time_img"></div>
+            <div class="ctn_block ctn_outline blockb ctn_fill" id="ctn_time_msg"><span id="time_msg"></span></div>
+        </div>
+        <div id="form_ctn">
+            <div class="ctn_block ctn_outline blockt ctn_fill" id="ctn_title">User Details</div>
+            <div class="ctn_outline" id="form_hero">
+                <div id="left_hero">
+                    <div id="ctn_form_tags">
+                        <table>
+                            <form action="main.html" id="form_main">
+                            <tr>
+                                <td>Name :</td>
+                                <td><input type="text" id="inp_name" placeholder="Enter your Name"><span class="err" id="err_name">*</span></td>
+                            </tr>
+                            <tr>
+                                <td>Age :</td>
+                                <td><input type="text" id="inp_age" placeholder="Enter your Age"><span class="err" id="err_age">*</span></td>
+                            </tr>
+                            <tr>
+                                <td>Email :</td>
+                                <td><input type="text" id="inp_email" placeholder="Enter your Email Address"><span class="err" id="err_email">*</span></td>
+                            </tr>
+                            <tr>
+                                <td>Password :</td>
+                                <td><input type="text" id="inp_pwd" placeholder="Create a Password"><span class="err" id="err_pwd">*</span></td>
+                            </tr>
+                            <tr>
+                                <td>Mobile No :</td>
+                                <td><input type="text" id="inp_mob" placeholder="Enter your Mobile Number"><span class="err" id="err_mob">*</span></td>
+                            </tr>
+                            <tr>
+                                <td>Date of Birth :</td>
+                                <td><input type="date" id="inp_dob"><span class="err" id="err_dob">*</span></td>
+                            </tr>
+                            <tr>
+                                <td>Time of Birth :</td>
+                                <td><input type="time" id="inp_tob"><span class="err" id="err_tob">*</span></td>
+                            </tr>
+                                <td>Enter Captcha :&nbsp</td>
+                                <td><input type="text" id="inp_captcha"><span class="err" id="err_captcha">*</span></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td align="right">
+                                    <input type="text" id="captcha_dspl" disabled>&nbsp
+                                    <i class="fa fa-refresh" aria-hidden="true" id="captcha_reload"></i>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div id="ctn_sub">
+                        <div id="err_msg">
+                        <span id="pwd_err_msg_uppr">Password Must Contain an UpperCase Character</span><br>
+                        <span id="pwd_err_msg_lowr">Password Must Contain an LowerCase Character</span><br>
+                        <span id="pwd_err_msg_num">Password Must Contain an Numeric Character</span><br>
+                        <span id="pwd_err_msg_spec">Password Must Contain an Special Character</span><br>
+                        <span id="err_msg">Please Fill the Missing Fields highlighted in (*) correctly</span><br>
+                        </div>
+                        <input type="submit" value="Submit" id="sub_btn" disabled>
+                        <span id="pwd_strength"></span>
+                    </div>
+                </div>
+                <hr class="ctn_block ctn_outline" id="m1"><hr class="ctn_block ctn_outline" id="m2">
+                <div id="right_hero">
+                    <div id="ctn_photo_tags">
+                        <div class="ctn_block ctn_outline" id="ctn_photo">
+                            <img src="" id="photo">
+                        </div><br>
+                        <span class="err" id="err_file">*</span><input type="file" accept="image/*" id="photo_src">
+                    </div>
+                    <div id="ctn_remaining_form_tags">
+                        <table>
+                        <tr>
+                            <td>Gender :</td>
+                            <td><input type="radio" name="gender">Male &nbsp<input type="radio" name="gender">Female&nbsp<span class="err" id="err_gend">*</span></td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" id="chk_hob">Hobbies :</td>
+                            <td><div id="ctn_hobby">
+                                <input type="text" class="hobbies" id="inp_hob1" disabled><button type="button" id="add_hobby_btn" disabled>Add_More</button>&nbsp<span class="err" id="err_hob">*</span><br>
+                            </div></td>
+                        </tr>
+                        <tr>
+                    </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </form>
+    </div>
+</body>
+</html>

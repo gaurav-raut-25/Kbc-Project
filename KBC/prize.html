@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/play.css">
+    <link rel="stylesheet" href="/resources/demos/style.css">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+    <script src="js/jQuery.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+    <script src="js/test.js"></script>
+    <title>KBC</title>
+</head>
+<body>
+    <div id="main_ctn">
+        <div class="ctn_outline" id="ctn_cheque">
+            <div id="out_userName">ABC</div>
+            <div id="out_userPrize">1000</div>
+            <img id="out_userImg" src="img/kbc_logo.png">
+        </div>
+    </div>
+</body>
+</html>
+<script>
+    $(document).ready(function(){
+        $("#out_userName").text(sessionStorage.getItem("userName"));
+        $("#out_userPrize").text(sessionStorage.getItem("userPrize"));
+        $("#out_userImg").prop("src", URL.createObjectURL(sessionStorage.getItem("userImg")));
+    })
+</script>
